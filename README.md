@@ -2,7 +2,7 @@
 
 # Ilyass Zerqtouni
 
-**PhD Candidate in Remote Sensing, Hydro-climate and AI**
+**PhD Candidate in Remote Sensing, Hydro-climate and AI**<br>
 FST Marrakech, Cadi Ayyad University (L3G lab), Morocco
 
 <a href="https://linkedin.com/in/zerqtouni"><img src="https://img.shields.io/badge/LinkedIn-Connect-6e40c9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=333"/></a>
