@@ -21,9 +21,9 @@ FST Marrakech, Cadi Ayyad University (L3G lab), Morocco
 
 I work with satellite data, climate reanalysis and machine learning to understand water and agriculture in Morocco.
 
-- **PhD thesis:** Integrating Satellite and Drone Data for Long-Term Agricultural Mapping, Monitoring, and Earth System Understanding (2026 – 2029)
+- **PhD thesis:** Integrating Satellite and Drone Data for Long-Term Agricultural Mapping, Monitoring, and Earth System Understanding (2026-2029)
 - **Supervisor:** Prof. A. Boudhar (FST Marrakech, UCA)
-- **Focus:** agro-hydrological digital twin of an irrigated perimeter (Tadla), field → drone → Sentinel-2 → Landsat
+- **Focus:** agro-hydrological digital twin of an irrigated perimeter (Tadla), from field data and drone to Sentinel-2 and Landsat
 - **MSc thesis:** evaluation of 15 gridded precipitation products against 154 quality-controlled rain gauges across Morocco, and benchmark of 11 bias correction methods (IWRI, UM6P)
 
 ## Toolbox
@@ -89,4 +89,5 @@ I work with satellite data, climate reanalysis and machine learning to understan
 
 Open to research collaborations on precipitation, remote sensing and AI for water.
 
-📫 ilyasszerqtouni5@gmail.com · [LinkedIn](https://linkedin.com/in/zerqtouni)
+Email: ilyasszerqtouni5@gmail.com<br>
+LinkedIn: [linkedin.com/in/zerqtouni](https://linkedin.com/in/zerqtouni)
