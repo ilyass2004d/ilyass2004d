@@ -8,9 +8,9 @@ FST Marrakech, Cadi Ayyad University (L3G lab), Morocco
 <a href="https://linkedin.com/in/zerqtouni"><img src="https://img.shields.io/badge/LinkedIn-Connect-6e40c9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=333"/></a>
 <a href="mailto:ilyasszerqtouni5@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-f0b429?style=for-the-badge&logo=gmail&logoColor=white&labelColor=333"/></a>
 <a href="https://github.com/ilyass2004d?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-6e40c9?style=for-the-badge&logo=github&logoColor=white&labelColor=333"/></a>
+<a href="https://orcid.org/0009-0008-5473-8015"><img src="https://img.shields.io/badge/ORCID-Profile-a6ce39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=333"/></a>
 <!-- Add when ready:
 <a href="LINK"><img src="https://img.shields.io/badge/Google_Scholar-Profile-f0b429?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=333"/></a>
-<a href="LINK"><img src="https://img.shields.io/badge/ORCID-Profile-a6ce39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=333"/></a>
 -->
 
 </div>
