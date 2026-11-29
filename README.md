@@ -9,6 +9,7 @@ FST Marrakech, Cadi Ayyad University (L3G lab), Morocco
 <a href="mailto:ilyasszerqtouni5@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-f0b429?style=for-the-badge&logo=gmail&logoColor=white&labelColor=333"/></a>
 <a href="https://github.com/ilyass2004d?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-6e40c9?style=for-the-badge&logo=github&logoColor=white&labelColor=333"/></a>
 <a href="https://orcid.org/0009-0008-5473-8015"><img src="https://img.shields.io/badge/ORCID-Profile-a6ce39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=333"/></a>
+<a href="https://www.researchgate.net/profile/Ilyass-Zerqtouni"><img src="https://img.shields.io/badge/ResearchGate-Profile-00ccbb?style=for-the-badge&logo=researchgate&logoColor=white&labelColor=333"/></a>
 <!-- Add when ready:
 <a href="LINK"><img src="https://img.shields.io/badge/Google_Scholar-Profile-f0b429?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=333"/></a>
 -->
@@ -63,8 +64,10 @@ I work with satellite data, climate reanalysis and machine learning to understan
 ![CMORPH](https://img.shields.io/badge/CMORPH-a371f7?style=flat-square)
 ![GPCP](https://img.shields.io/badge/GPCP-a371f7?style=flat-square)
 ![GPCC](https://img.shields.io/badge/GPCC-a371f7?style=flat-square)
+![Sentinel-1](https://img.shields.io/badge/Sentinel--1-a371f7?style=flat-square)
 ![Sentinel-2](https://img.shields.io/badge/Sentinel--2-a371f7?style=flat-square)
 ![Landsat](https://img.shields.io/badge/Landsat-a371f7?style=flat-square)
+![MODIS](https://img.shields.io/badge/MODIS-a371f7?style=flat-square)
 ![VIIRS](https://img.shields.io/badge/DMSP_/_VIIRS-a371f7?style=flat-square)
 
 ## Publications
